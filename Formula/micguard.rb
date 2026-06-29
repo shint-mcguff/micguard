@@ -3,7 +3,7 @@ class Micguard < Formula
   homepage "https://github.com/shint-mcguff/micguard"
   url "https://github.com/shint-mcguff/micguard/releases/download/v0.1.0/micguard-v0.1.0-universal-macos.tar.gz"
   # Filled in after the v0.1.0 release asset is built by CI.
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "f2c9bea633e1893e55ab6ec04580f4fe614e5aaa073df44ce0c8a4306f85b0d4"
   license "MIT"
   version "0.1.0"
 
